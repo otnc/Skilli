@@ -3,8 +3,8 @@ module github.com/otnc/Skilli
 go 1.27.3
 
 require (
-	github.com/egoist/mygo v0.9.2
-	golang.org/x/sys v0.50.0
+	github.com/egoist/mygo v0.11.1
+	golang.org/x/sys v0.51.0
 )
 
 require (
